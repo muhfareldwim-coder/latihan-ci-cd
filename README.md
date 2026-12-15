@@ -23,3 +23,4 @@ Branch `main` dilindungi ruleset: perubahan harus lewat pull request dan check `
 ## Threshold coverage
 
 Coverage minimal 80% (`--cov-fail-under=80`). Di bawah itu pipeline gagal.
+tes push langsung
